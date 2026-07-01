@@ -9,7 +9,8 @@
         "max_uses": 12,
         "experience": 1,
         "price_multiplier": 0.05,
-        "demand": 1
+        "demand": 1,
+        "weight": 16
       },
       {
         "buy_item": "minecraft:emerald",
@@ -19,7 +20,8 @@
         "max_uses": 12,
         "experience": 1,
         "price_multiplier": 0.05,
-        "demand": 1
+        "demand": 1,
+        "weight": 1
       },
       {
         "buy_item": "minecraft:emerald",
@@ -29,7 +31,8 @@
         "max_uses": 12,
         "experience": 1,
         "price_multiplier": 0.05,
-        "demand": 1
+        "demand": 1,
+        "weight": 1
       },
       {
         "buy_item": "minecraft:emerald",
@@ -39,7 +42,8 @@
         "max_uses": 12,
         "experience": 1,
         "price_multiplier": 0.05,
-        "demand": 1
+        "demand": 1,
+        "weight": 1
       },
       {
         "buy_item": "minecraft:emerald",
@@ -49,7 +53,8 @@
         "max_uses": 12,
         "experience": 1,
         "price_multiplier": 0.05,
-        "demand": 1
+        "demand": 1,
+        "weight": 1
       },
       {
         "buy_item": "minecraft:emerald",
@@ -59,7 +64,8 @@
         "max_uses": 12,
         "experience": 1,
         "price_multiplier": 0.05,
-        "demand": 1
+        "demand": 1,
+        "weight": 1
       },
       {
         "buy_item": "minecraft:emerald",
@@ -69,7 +75,8 @@
         "max_uses": 12,
         "experience": 1,
         "price_multiplier": 0.05,
-        "demand": 1
+        "demand": 1,
+        "weight": 1
       },
       {
         "buy_item": "minecraft:emerald",
@@ -79,7 +86,8 @@
         "max_uses": 12,
         "experience": 1,
         "price_multiplier": 0.05,
-        "demand": 1
+        "demand": 1,
+        "weight": 1
       },
       {
         "buy_item": "minecraft:emerald",
@@ -89,7 +97,8 @@
         "max_uses": 12,
         "experience": 1,
         "price_multiplier": 0.05,
-        "demand": 1
+        "demand": 1,
+        "weight": 1
       },
       {
         "buy_item": "minecraft:emerald",
@@ -99,7 +108,8 @@
         "max_uses": 12,
         "experience": 1,
         "price_multiplier": 0.05,
-        "demand": 1
+        "demand": 1,
+        "weight": 1
       },
       {
         "buy_item": "minecraft:emerald",
@@ -109,7 +119,8 @@
         "max_uses": 12,
         "experience": 1,
         "price_multiplier": 0.05,
-        "demand": 1
+        "demand": 1,
+        "weight": 1
       },
       {
         "buy_item": "minecraft:emerald",
@@ -119,7 +130,8 @@
         "max_uses": 12,
         "experience": 1,
         "price_multiplier": 0.05,
-        "demand": 1
+        "demand": 1,
+        "weight": 1
       },
       {
         "buy_item": "minecraft:emerald",
@@ -129,7 +141,8 @@
         "max_uses": 12,
         "experience": 1,
         "price_multiplier": 0.05,
-        "demand": 1
+        "demand": 1,
+        "weight": 1
       },
       {
         "buy_item": "minecraft:emerald",
@@ -139,7 +152,8 @@
         "max_uses": 12,
         "experience": 1,
         "price_multiplier": 0.05,
-        "demand": 1
+        "demand": 1,
+        "weight": 1
       },
       {
         "buy_item": "minecraft:emerald",
@@ -149,7 +163,8 @@
         "max_uses": 12,
         "experience": 1,
         "price_multiplier": 0.05,
-        "demand": 1
+        "demand": 1,
+        "weight": 1
       },
       {
         "buy_item": "minecraft:emerald",
@@ -159,7 +174,8 @@
         "max_uses": 12,
         "experience": 1,
         "price_multiplier": 0.05,
-        "demand": 1
+        "demand": 1,
+        "weight": 1
       },
       {
         "buy_item": "minecraft:emerald",
@@ -169,7 +185,8 @@
         "max_uses": 12,
         "experience": 1,
         "price_multiplier": 0.05,
-        "demand": 1
+        "demand": 1,
+        "weight": 1
       }
     ]
   }
